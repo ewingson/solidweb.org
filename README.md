@@ -1,5 +1,11 @@
 # solidweb.org
 
-[![Join the chat at https://gitter.im/solidweb-org/community](https://badges.gitter.im/solidweb-org/community.svg)](https://gitter.im/solidweb-org/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+### solidweb.org
 
-Source repository of [solidweb.org](https://solidweb.org), dummy (means only index page)
+url                https://solidweb.org
+register           https://solidweb.org/register
+login              https://solidweb.org/login
+version            6.0.0
+mashlib            3.1.2
+chat               https://matrix.to/#/!wGVxVQktxjyORNHQrA:matrix.org?via=matrix.org&via=gitter.im&via=chat.semantic.works
+last_touched       2026-12-01
