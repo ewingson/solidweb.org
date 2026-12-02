@@ -5,6 +5,7 @@
 | Field        | Value |
 |--------------|-------|
 | url          | https://solidweb.org |
+| type         | Node Solid Server |
 | register     | https://solidweb.org/register |
 | login        | https://solidweb.org/login |
 | version      | 6.0.0 |
